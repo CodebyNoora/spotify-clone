@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player (UI Clone)</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="nav-links">
+                <a href="#" class="nav-item active"><i class="fa-solid fa-house"></i> Home</a>
+                <a href="#" class="nav-item"><i class="fa-solid fa-magnifying-glass"></i> Search</a>
+            </div>
+            <div class="library">
+                <div class="lib-header">
+                    <button class="lib-btn"><i class="fa-solid fa-book"></i> Your Library</button>
+                    <i class="fa-solid fa-plus add-icon"></i>
+                </div>
+                <div class="lib-box">
+                    <p class="box-p1">Create your first playlist</p>
+                    <p class="box-p2">It's easy, we'll help you</p>
+                    <button class="badge">Create playlist</button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="top-nav">
+                <div class="nav-buttons">
+                    <button class="nav-arrow"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="nav-arrow"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+                <div class="user-badge">
+                    <button class="badge premium-btn">Explore Premium</button>
+                    <button class="dark-badge"><i class="fa-regular fa-circle-down"></i> Install App</button>
+                </div>
+            </header>
+
+            <section class="content-section">
+                <h2>Popular Albums</h2>
+                <div class="card-grid">
+                    <!-- Card 1 -->
+                    <div class="card">
+                        <div class="img-container">
+                            <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+                            <div class="placeholder-img blue-grad"></div>
+                        </div>
+                        <h3>Chill Lo-Fi Beats</h3>
+                        <p>Relax and focus with soft instrumental beats.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="card">
+                        <div class="img-container">
+                            <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+                            <div class="placeholder-img purple-grad"></div>
+                        </div>
+                        <h3>Coding Session</h3>
+                        <p>Deep electronic syntax rhythms for programmers.</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="card">
+                        <div class="img-container">
+                            <div class="play-btn"><i class="fa-solid fa-play"></i></div>
+                            <div class="placeholder-img green-grad"></div>
+                        </div>
+                        <h3>Top Hits 2026</h3>
+                        <p>The hottest tracks around the globe right now.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Persistent Bottom Player Bar -->
+        <footer class="player-bar">
+            <div class="track-info">
+                <div class="mini-img default-grad"></div>
+                <div class="track-details">
+                    <h4 id="current-title">Select a Track</h4>
+                    <p id="current-artist">Album Mix</p>
+                </div>
+                <i class="fa-regular fa-heart heart-icon" id="heart-btn"></i>
+            </div>
+            
+            <div class="player-controls">
+                <div class="control-buttons">
+                    <i class="fa-solid fa-shuffle ctrl-icon"></i>
+                    <i class="fa-solid fa-backward-step ctrl-icon"></i>
+                    <i class="fa-solid fa-circle-play main-play" id="master-play"></i>
+                    <i class="fa-solid fa-forward-step ctrl-icon"></i>
+                    <i class="fa-solid fa-rotate-left ctrl-icon"></i>
+                </div>
+                <div class="progress-container">
+                    <span>0:00</span>
+                    <div class="progress-bar"><div class="fill"></div></div>
+                    <span>3:45</span>
+                </div>
+            </div>
+
+            <div class="volume-controls">
+                <i class="fa-solid fa-microphone ctrl-icon"></i>
+                <i class="fa-solid fa-bars ctrl-icon"></i>
+                <i class="fa-solid fa-volume-high ctrl-icon"></i>
+                <div class="volume-bar"><div class="fill"></div></div>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
